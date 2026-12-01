@@ -14,7 +14,9 @@ The goal of this repository is to document my progress as I work through the pla
   - *Section 2* — 🚧 In progress. This section explains how to multiply two matrices by combining rows and columns with nested loops, returning `null` when their dimensions are incompatible through a series of chapters.
 - **Go**
   - *Section 1* — 🚧 In progress. Currently working through the introductory chapters: printing with `fmt.Println` (including multi-argument output), single-line and multi-line comments, and program structure with `package main` / `func main()`. More chapters are on the way.
+- **Rust**
+  - *Section 1* — 🚧 In progress. Just started the **Rust Fundamentals** track (75 lessons, 68 challenges, 1 project). The chapters cover program structure and comments, variables and mutability, type declaration/inference/casting, operators, `if`/`match` decision making, console I/O, loops, variable bindings and shadowing, functions, arrays, string methods and the `format!` macro, plus the Calculator App project and final challenges.
 
-<!-- TODO: Add TypeScript, Rust, C++, as additional supported languages -->
+<!-- TODO: Add TypeScript, C++, as additional supported languages -->
 
 More languages may be added in the future as I continue expanding the exercises.
